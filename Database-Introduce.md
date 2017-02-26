@@ -34,7 +34,7 @@ Ndetail  varchar 通知内容
 ##organizers表
 
 ```
-SID      int       系列活动ID
+ID      int        具体活动ID
 Oname    varchar   组织名称
 Otype    enum('main', 'assist') 组织在本活动中主办(main)还是协办(assist)
 ```
