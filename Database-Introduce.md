@@ -49,6 +49,7 @@ Sname    varchar 系列活动名称
 ##subscribe表
 
 ```
+pkey      int         用于主键的自增列
 userID    varchar     用户ID(可能是易班的ID?)
 ID        int         关注的活动ID
 ```
