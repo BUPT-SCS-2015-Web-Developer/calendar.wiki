@@ -10,7 +10,7 @@ type      enum('blue', 'orange', 'red', 'green')  活动类型
 detail    mediumtext 活动详细介绍
 images    varchar    海报存储地址
 locate    varchar    活动举办地点
-SID       int        该具体活动属于的系列ID
+SID       int        该具体活动属于的系列ID（如果为0说明是单独活动，不和任何系列活动相关联）
 QRcode    varchar    二维码存储地址
 
 ```
@@ -27,7 +27,7 @@ QRcode    varchar    二维码存储地址
 
 ```
 NID      int     通知编号(主键)
-ID       int     所属活动ID
+ID       int     所属活动ID（如果为0说明是单独通知，比如跨月大型活动等，不和任何具体活动相关联）
 Ndetail  varchar 通知内容
 ```
 
